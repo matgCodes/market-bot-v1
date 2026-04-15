@@ -1,0 +1,31 @@
+{
+  "name": "market-botv1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "app": "node src/app/start-single-item-app.js",
+    "approve-draft": "node src/cli/transition-listing.js --action approve-draft",
+    "draft": "node src/cli/create-listing-draft.js",
+    "listings": "node src/cli/list-listings.js",
+    "mark-confirmation-received": "node src/cli/transition-listing.js --action mark-confirmation-received",
+    "mark-published": "node src/cli/transition-listing.js --action mark-published",
+    "mark-submitted": "node src/cli/transition-listing.js --action mark-submitted",
+    "reject-draft": "node src/cli/transition-listing.js --action reject-draft",
+    "show-listing": "node src/cli/show-listing.js",
+    "test": "node --test",
+    "test:watch": "node --test --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^17.2.0",
+    "next": "^16.2.3",
+    "openai": "^6.34.0",
+    "playwright": "^1.54.1",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5"
+  }
+}

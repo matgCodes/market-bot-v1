@@ -1,0 +1,7 @@
+.DS_Store
+.env
+.idea/
+auth.json
+data/
+node_modules/
+npm-debug.log*
